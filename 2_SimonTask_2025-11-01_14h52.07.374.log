@@ -1,0 +1,463 @@
+31.6069 	INFO 	Loaded monitor calibration from ['2025_08_12 10:43']
+31.6189 	WARNING 	User requested fullscreen with size [1024  768], but screen is actually [1920, 1080]. Using actual size
+32.1015 	INFO 	Using renderer 'Intel(R) Iris(R) Xe Graphics' for graphics
+32.1015 	INFO 	OpenGL version supported by driver is 4..
+32.2331 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x000002B235F5B100>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x000002B235F5B0A0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x000002B236042A70>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(0.0), np.float64(0.0)], screen=0, size=array([1920, 1080]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+32.2332 	EXP 	window1: backgroundImage = ''
+32.2332 	EXP 	window1: backgroundFit = 'none'
+33.1137 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+33.1137 	EXP 	window1: recordFrameIntervals = False
+33.2711 	EXP 	window1: recordFrameIntervals = True
+33.4554 	EXP 	Screen (0) actual frame rate measured at 59.92Hz
+33.4555 	EXP 	window1: recordFrameIntervals = False
+33.5629 	INFO 	keyboard.Keyboard is using ptb backend.
+33.5632 	INFO 	keyboard.Keyboard is using ptb backend.
+33.5633 	EXP 	SimonTask: status = STARTED
+33.8769 	EXP 	Created fixation = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='+', units='height', win=Window(...), wrapWidth=1)
+33.8789 	EXP 	Created Stimulus = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-1.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='Stimulus', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.1, 0.1]), units='height', vertices=ndarray(...), win=Window(...))
+0.0099 	EXP 	Imported simon task cond(Sheet1).csv as conditions, 4 conditions, 4 params
+0.0108 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'color': 'green', 'position': [-0.3, 0], 'correct_key': 'm', 'congruency': 'incongruent', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+0.0164 	INFO 	Keyboard events cleared
+0.0163 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+0.0163 	EXP 	fixation: autoDraw = True
+0.0163 	EXP 	Stimulus: autoDraw = True
+0.5250 	EXP 	fixation: autoDraw = False
+1.0249 	EXP 	Stimulus: autoDraw = False
+1.2871 	EXP 	Device response: <KeyPress from None: t=1.269259399996372, value=m, duration=None>
+1.2873 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'color': 'green', 'position': [0.3, 0], 'correct_key': 'm', 'congruency': 'congruent', 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+1.2888 	DATA 	Keypress: m
+1.2915 	INFO 	Keyboard events cleared
+1.2914 	EXP 	fixation: autoDraw = False
+1.2914 	EXP 	Stimulus: autoDraw = False
+1.2914 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+1.2914 	EXP 	fixation: autoDraw = True
+1.2914 	EXP 	Stimulus: autoDraw = True
+1.4421 	EXP 	Device response: <KeyPress from None: t=1.269259399996372, value=m, duration=0.1615139000059571>
+1.7254 	EXP 	Device response: <KeyPress from None: t=1.7248565999907441, value=z, duration=None>
+1.7258 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'color': 'red', 'position': [-0.3, 0], 'correct_key': 'z', 'congruency': 'congruent', 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+1.7288 	DATA 	Keypress: z
+1.7415 	INFO 	Keyboard events cleared
+1.7414 	EXP 	fixation: autoDraw = False
+1.7414 	EXP 	Stimulus: autoDraw = False
+1.7414 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+1.7414 	EXP 	fixation: autoDraw = True
+1.7414 	EXP 	Stimulus: autoDraw = True
+1.8754 	EXP 	Device response: <KeyPress from None: t=1.7248565999907441, value=z, duration=0.15006200000061654>
+2.2414 	EXP 	fixation: autoDraw = False
+2.3584 	EXP 	Device response: <KeyPress from None: t=2.3531576999812387, value=z, duration=None>
+2.3589 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'color': 'red', 'position': [0.3, 0], 'correct_key': 'z', 'congruency': 'incongruent', 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+2.3635 	DATA 	Keypress: z
+2.3747 	INFO 	Keyboard events cleared
+2.3745 	EXP 	fixation: autoDraw = False
+2.3745 	EXP 	Stimulus: autoDraw = False
+2.3745 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+2.3745 	EXP 	fixation: autoDraw = True
+2.3745 	EXP 	Stimulus: autoDraw = True
+2.4915 	EXP 	Device response: <KeyPress from None: t=2.3531576999812387, value=z, duration=0.12188410002272576>
+2.8744 	EXP 	fixation: autoDraw = False
+2.9083 	EXP 	Device response: <KeyPress from None: t=2.9067614999949, value=m, duration=None>
+2.9087 	EXP 	New trial (rep=1, index=0): <Trial 4 (0 in rep 1) data={'color': 'green', 'position': [0.3, 0], 'correct_key': 'm', 'congruency': 'congruent', 'thisN': 4, 'thisTrialN': 0, 'thisRepN': 1}>
+2.9124 	DATA 	Keypress: m
+2.9247 	INFO 	Keyboard events cleared
+2.9245 	EXP 	fixation: autoDraw = False
+2.9245 	EXP 	Stimulus: autoDraw = False
+2.9245 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+2.9245 	EXP 	fixation: autoDraw = True
+2.9245 	EXP 	Stimulus: autoDraw = True
+3.0251 	EXP 	Device response: <KeyPress from None: t=2.9067614999949, value=m, duration=0.10653160000219941>
+3.0418 	EXP 	Device response: <KeyPress from None: t=3.028086299978895, value=z, duration=None>
+3.0422 	EXP 	New trial (rep=1, index=1): <Trial 5 (1 in rep 1) data={'color': 'green', 'position': [-0.3, 0], 'correct_key': 'm', 'congruency': 'incongruent', 'thisN': 5, 'thisTrialN': 1, 'thisRepN': 1}>
+3.0460 	DATA 	Keypress: z
+3.0581 	INFO 	Keyboard events cleared
+3.0580 	EXP 	fixation: autoDraw = False
+3.0580 	EXP 	Stimulus: autoDraw = False
+3.0580 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+3.0580 	EXP 	fixation: autoDraw = True
+3.0580 	EXP 	Stimulus: autoDraw = True
+3.1251 	EXP 	Device response: <KeyPress from None: t=3.028086299978895, value=z, duration=0.0844824000087101>
+3.5575 	EXP 	fixation: autoDraw = False
+3.6590 	DATA 	Keypress: m
+3.6747 	EXP 	Device response: <KeyPress from None: t=3.6577912000066135, value=m, duration=None>
+3.6751 	EXP 	New trial (rep=1, index=2): <Trial 6 (2 in rep 1) data={'color': 'red', 'position': [-0.3, 0], 'correct_key': 'z', 'congruency': 'congruent', 'thisN': 6, 'thisTrialN': 2, 'thisRepN': 1}>
+3.6911 	INFO 	Keyboard events cleared
+3.6910 	EXP 	fixation: autoDraw = False
+3.6910 	EXP 	Stimulus: autoDraw = False
+3.6910 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+3.6910 	EXP 	fixation: autoDraw = True
+3.6910 	EXP 	Stimulus: autoDraw = True
+3.8246 	EXP 	Device response: <KeyPress from None: t=3.6577912000066135, value=m, duration=0.15029279998270795>
+4.1909 	EXP 	fixation: autoDraw = False
+4.5245 	EXP 	Device response: <KeyPress from None: t=4.5240117000066675, value=z, duration=None>
+4.5249 	EXP 	New trial (rep=1, index=3): <Trial 7 (3 in rep 1) data={'color': 'red', 'position': [0.3, 0], 'correct_key': 'z', 'congruency': 'incongruent', 'thisN': 7, 'thisTrialN': 3, 'thisRepN': 1}>
+4.5282 	DATA 	Keypress: z
+4.5406 	INFO 	Keyboard events cleared
+4.5404 	EXP 	fixation: autoDraw = False
+4.5404 	EXP 	Stimulus: autoDraw = False
+4.5404 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+4.5404 	EXP 	fixation: autoDraw = True
+4.5404 	EXP 	Stimulus: autoDraw = True
+4.6580 	EXP 	Device response: <KeyPress from None: t=4.5240117000066675, value=z, duration=0.12297169998055324>
+5.0404 	EXP 	fixation: autoDraw = False
+5.0911 	EXP 	Device response: <KeyPress from None: t=5.08137099997839, value=z, duration=None>
+5.0915 	EXP 	New trial (rep=2, index=0): <Trial 8 (0 in rep 2) data={'color': 'green', 'position': [-0.3, 0], 'correct_key': 'm', 'congruency': 'incongruent', 'thisN': 8, 'thisTrialN': 0, 'thisRepN': 2}>
+5.0953 	DATA 	Keypress: z
+5.1071 	INFO 	Keyboard events cleared
+5.1070 	EXP 	fixation: autoDraw = False
+5.1070 	EXP 	Stimulus: autoDraw = False
+5.1070 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+5.1070 	EXP 	fixation: autoDraw = True
+5.1070 	EXP 	Stimulus: autoDraw = True
+5.2243 	EXP 	Device response: <KeyPress from None: t=5.08137099997839, value=z, duration=0.13270200000260957>
+5.6066 	EXP 	fixation: autoDraw = False
+5.8069 	EXP 	Device response: <KeyPress from None: t=5.8036048999929335, value=m, duration=None>
+5.8072 	EXP 	New trial (rep=2, index=1): <Trial 9 (1 in rep 2) data={'color': 'red', 'position': [0.3, 0], 'correct_key': 'z', 'congruency': 'incongruent', 'thisN': 9, 'thisTrialN': 1, 'thisRepN': 2}>
+5.8098 	DATA 	Keypress: m
+5.8233 	INFO 	Keyboard events cleared
+5.8232 	EXP 	fixation: autoDraw = False
+5.8232 	EXP 	Stimulus: autoDraw = False
+5.8232 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+5.8232 	EXP 	fixation: autoDraw = True
+5.8232 	EXP 	Stimulus: autoDraw = True
+5.9231 	EXP 	Device response: <KeyPress from None: t=5.8036048999929335, value=m, duration=0.11603840001043864>
+6.3231 	EXP 	fixation: autoDraw = False
+6.4903 	EXP 	Device response: <KeyPress from None: t=6.4888217999832705, value=z, duration=None>
+6.4907 	EXP 	New trial (rep=2, index=2): <Trial 10 (2 in rep 2) data={'color': 'red', 'position': [-0.3, 0], 'correct_key': 'z', 'congruency': 'congruent', 'thisN': 10, 'thisTrialN': 2, 'thisRepN': 2}>
+6.4939 	DATA 	Keypress: z
+6.5066 	INFO 	Keyboard events cleared
+6.5064 	EXP 	fixation: autoDraw = False
+6.5064 	EXP 	Stimulus: autoDraw = False
+6.5064 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+6.5064 	EXP 	fixation: autoDraw = True
+6.5064 	EXP 	Stimulus: autoDraw = True
+6.6236 	EXP 	Device response: <KeyPress from None: t=6.4888217999832705, value=z, duration=0.1333681000105571>
+7.0061 	EXP 	fixation: autoDraw = False
+7.0906 	DATA 	Keypress: z
+7.1065 	EXP 	Device response: <KeyPress from None: t=7.089517299988074, value=z, duration=None>
+7.1068 	EXP 	New trial (rep=2, index=3): <Trial 11 (3 in rep 2) data={'color': 'green', 'position': [0.3, 0], 'correct_key': 'm', 'congruency': 'congruent', 'thisN': 11, 'thisTrialN': 3, 'thisRepN': 2}>
+7.1233 	INFO 	Keyboard events cleared
+7.1231 	EXP 	fixation: autoDraw = False
+7.1231 	EXP 	Stimulus: autoDraw = False
+7.1231 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+7.1231 	EXP 	fixation: autoDraw = True
+7.1231 	EXP 	Stimulus: autoDraw = True
+7.2236 	EXP 	Device response: <KeyPress from None: t=7.089517299988074, value=z, duration=0.13351010001497343>
+7.6230 	EXP 	fixation: autoDraw = False
+7.6579 	DATA 	Keypress: m
+7.6730 	EXP 	Device response: <KeyPress from None: t=7.6561537999950815, value=m, duration=None>
+7.6735 	EXP 	New trial (rep=3, index=0): <Trial 12 (0 in rep 3) data={'color': 'green', 'position': [0.3, 0], 'correct_key': 'm', 'congruency': 'congruent', 'thisN': 12, 'thisTrialN': 0, 'thisRepN': 3}>
+7.6894 	INFO 	Keyboard events cleared
+7.6893 	EXP 	fixation: autoDraw = False
+7.6893 	EXP 	Stimulus: autoDraw = False
+7.6893 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+7.6893 	EXP 	fixation: autoDraw = True
+7.6893 	EXP 	Stimulus: autoDraw = True
+7.7900 	EXP 	Device response: <KeyPress from None: t=7.6561537999950815, value=m, duration=0.1336169999849517>
+8.1892 	EXP 	fixation: autoDraw = False
+8.6893 	EXP 	Stimulus: autoDraw = False
+8.7565 	EXP 	Device response: <KeyPress from None: t=8.75240679999115, value=m, duration=None>
+8.7569 	EXP 	New trial (rep=3, index=1): <Trial 13 (1 in rep 3) data={'color': 'red', 'position': [0.3, 0], 'correct_key': 'z', 'congruency': 'incongruent', 'thisN': 13, 'thisTrialN': 1, 'thisRepN': 3}>
+8.7608 	DATA 	Keypress: m
+8.7725 	INFO 	Keyboard events cleared
+8.7723 	EXP 	fixation: autoDraw = False
+8.7723 	EXP 	Stimulus: autoDraw = False
+8.7723 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+8.7723 	EXP 	fixation: autoDraw = True
+8.7723 	EXP 	Stimulus: autoDraw = True
+8.9064 	EXP 	Device response: <KeyPress from None: t=8.75240679999115, value=m, duration=0.13790659999358468>
+9.2719 	EXP 	fixation: autoDraw = False
+9.2892 	EXP 	Device response: <KeyPress from None: t=9.284526500006905, value=z, duration=None>
+9.2895 	EXP 	New trial (rep=3, index=2): <Trial 14 (2 in rep 3) data={'color': 'green', 'position': [-0.3, 0], 'correct_key': 'm', 'congruency': 'incongruent', 'thisN': 14, 'thisTrialN': 2, 'thisRepN': 3}>
+9.2911 	DATA 	Keypress: z
+9.3056 	INFO 	Keyboard events cleared
+9.3054 	EXP 	fixation: autoDraw = False
+9.3054 	EXP 	Stimulus: autoDraw = False
+9.3054 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+9.3054 	EXP 	fixation: autoDraw = True
+9.3054 	EXP 	Stimulus: autoDraw = True
+9.4562 	EXP 	Device response: <KeyPress from None: t=9.284526500006905, value=z, duration=0.15952809998998418>
+9.8056 	EXP 	fixation: autoDraw = False
+9.8893 	EXP 	Device response: <KeyPress from None: t=9.888493000005838, value=z, duration=None>
+9.8897 	EXP 	New trial (rep=3, index=3): <Trial 15 (3 in rep 3) data={'color': 'red', 'position': [-0.3, 0], 'correct_key': 'z', 'congruency': 'congruent', 'thisN': 15, 'thisTrialN': 3, 'thisRepN': 3}>
+9.8936 	DATA 	Keypress: z
+9.9053 	INFO 	Keyboard events cleared
+9.9052 	EXP 	fixation: autoDraw = False
+9.9052 	EXP 	Stimulus: autoDraw = False
+9.9052 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+9.9052 	EXP 	fixation: autoDraw = True
+9.9052 	EXP 	Stimulus: autoDraw = True
+10.0058 	EXP 	Device response: <KeyPress from None: t=9.888493000005838, value=z, duration=0.11513879999984056>
+10.4050 	EXP 	fixation: autoDraw = False
+10.5720 	EXP 	Device response: <KeyPress from None: t=10.558469199982937, value=z, duration=None>
+10.5723 	EXP 	New trial (rep=4, index=0): <Trial 16 (0 in rep 4) data={'color': 'red', 'position': [-0.3, 0], 'correct_key': 'z', 'congruency': 'congruent', 'thisN': 16, 'thisTrialN': 0, 'thisRepN': 4}>
+10.5757 	DATA 	Keypress: z
+10.5886 	INFO 	Keyboard events cleared
+10.5884 	EXP 	fixation: autoDraw = False
+10.5884 	EXP 	Stimulus: autoDraw = False
+10.5884 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+10.5884 	EXP 	fixation: autoDraw = True
+10.5884 	EXP 	Stimulus: autoDraw = True
+10.6892 	EXP 	Device response: <KeyPress from None: t=10.558469199982937, value=z, duration=0.12928870000177994>
+11.0886 	EXP 	fixation: autoDraw = False
+11.5879 	EXP 	Stimulus: autoDraw = False
+12.3386 	EXP 	Device response: <KeyPress from None: t=12.330445900006453, value=m, duration=None>
+12.3390 	EXP 	New trial (rep=4, index=1): <Trial 17 (1 in rep 4) data={'color': 'green', 'position': [0.3, 0], 'correct_key': 'm', 'congruency': 'congruent', 'thisN': 17, 'thisTrialN': 1, 'thisRepN': 4}>
+12.3426 	DATA 	Keypress: m
+12.3546 	INFO 	Keyboard events cleared
+12.3545 	EXP 	fixation: autoDraw = False
+12.3545 	EXP 	Stimulus: autoDraw = False
+12.3545 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+12.3545 	EXP 	fixation: autoDraw = True
+12.3545 	EXP 	Stimulus: autoDraw = True
+12.4720 	EXP 	Device response: <KeyPress from None: t=12.330445900006453, value=m, duration=0.1340104999835603>
+12.8542 	EXP 	fixation: autoDraw = False
+12.8893 	DATA 	Keypress: m
+12.9047 	EXP 	Device response: <KeyPress from None: t=12.888759900000878, value=m, duration=None>
+12.9050 	EXP 	New trial (rep=4, index=2): <Trial 18 (2 in rep 4) data={'color': 'green', 'position': [-0.3, 0], 'correct_key': 'm', 'congruency': 'incongruent', 'thisN': 18, 'thisTrialN': 2, 'thisRepN': 4}>
+12.9210 	INFO 	Keyboard events cleared
+12.9208 	EXP 	fixation: autoDraw = False
+12.9208 	EXP 	Stimulus: autoDraw = False
+12.9208 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+12.9208 	EXP 	fixation: autoDraw = True
+12.9208 	EXP 	Stimulus: autoDraw = True
+13.0383 	EXP 	Device response: <KeyPress from None: t=12.888759900000878, value=m, duration=0.13497039998765104>
+13.3899 	DATA 	Keypress: m
+13.4048 	EXP 	Device response: <KeyPress from None: t=13.388110800005961, value=m, duration=None>
+13.4052 	EXP 	New trial (rep=4, index=3): <Trial 19 (3 in rep 4) data={'color': 'red', 'position': [0.3, 0], 'correct_key': 'z', 'congruency': 'incongruent', 'thisN': 19, 'thisTrialN': 3, 'thisRepN': 4}>
+13.4213 	INFO 	Keyboard events cleared
+13.4211 	EXP 	fixation: autoDraw = False
+13.4211 	EXP 	fixation: autoDraw = False
+13.4211 	EXP 	Stimulus: autoDraw = False
+13.4211 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+13.4211 	EXP 	fixation: autoDraw = True
+13.4211 	EXP 	Stimulus: autoDraw = True
+13.5548 	EXP 	Device response: <KeyPress from None: t=13.388110800005961, value=m, duration=0.1614044999878388>
+13.9204 	EXP 	fixation: autoDraw = False
+14.0546 	EXP 	Device response: <KeyPress from None: t=14.043096999987029, value=z, duration=None>
+14.0549 	EXP 	New trial (rep=5, index=0): <Trial 20 (0 in rep 5) data={'color': 'red', 'position': [-0.3, 0], 'correct_key': 'z', 'congruency': 'congruent', 'thisN': 20, 'thisTrialN': 0, 'thisRepN': 5}>
+14.0581 	DATA 	Keypress: z
+14.0706 	INFO 	Keyboard events cleared
+14.0705 	EXP 	fixation: autoDraw = False
+14.0705 	EXP 	Stimulus: autoDraw = False
+14.0705 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+14.0705 	EXP 	fixation: autoDraw = True
+14.0705 	EXP 	Stimulus: autoDraw = True
+14.2380 	EXP 	Device response: <KeyPress from None: t=14.043096999987029, value=z, duration=0.17874450000817887>
+14.5703 	EXP 	fixation: autoDraw = False
+14.6041 	EXP 	Device response: <KeyPress from None: t=14.594514399999753, value=z, duration=None>
+14.6043 	EXP 	New trial (rep=5, index=1): <Trial 21 (1 in rep 5) data={'color': 'green', 'position': [-0.3, 0], 'correct_key': 'm', 'congruency': 'incongruent', 'thisN': 21, 'thisTrialN': 1, 'thisRepN': 5}>
+14.6071 	DATA 	Keypress: z
+14.6202 	INFO 	Keyboard events cleared
+14.6201 	EXP 	fixation: autoDraw = False
+14.6201 	EXP 	Stimulus: autoDraw = False
+14.6201 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+14.6201 	EXP 	fixation: autoDraw = True
+14.6201 	EXP 	Stimulus: autoDraw = True
+14.7381 	EXP 	Device response: <KeyPress from None: t=14.594514399999753, value=z, duration=0.12818410000181757>
+15.1199 	EXP 	fixation: autoDraw = False
+15.1537 	EXP 	Device response: <KeyPress from None: t=15.151976399996784, value=m, duration=None>
+15.1540 	EXP 	New trial (rep=5, index=2): <Trial 22 (2 in rep 5) data={'color': 'green', 'position': [0.3, 0], 'correct_key': 'm', 'congruency': 'congruent', 'thisN': 22, 'thisTrialN': 2, 'thisRepN': 5}>
+15.1569 	DATA 	Keypress: m
+15.1702 	INFO 	Keyboard events cleared
+15.1700 	EXP 	fixation: autoDraw = False
+15.1700 	EXP 	Stimulus: autoDraw = False
+15.1700 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+15.1700 	EXP 	fixation: autoDraw = True
+15.1700 	EXP 	Stimulus: autoDraw = True
+15.3037 	EXP 	Device response: <KeyPress from None: t=15.151976399996784, value=m, duration=0.13823350000893697>
+15.6702 	EXP 	fixation: autoDraw = False
+16.1539 	EXP 	Device response: <KeyPress from None: t=16.150173100002576, value=m, duration=None>
+16.1543 	EXP 	New trial (rep=5, index=3): <Trial 23 (3 in rep 5) data={'color': 'red', 'position': [0.3, 0], 'correct_key': 'z', 'congruency': 'incongruent', 'thisN': 23, 'thisTrialN': 3, 'thisRepN': 5}>
+16.1587 	DATA 	Keypress: m
+16.1701 	INFO 	Keyboard events cleared
+16.1699 	EXP 	Stimulus: autoDraw = False
+16.1699 	EXP 	fixation: autoDraw = False
+16.1699 	EXP 	Stimulus: autoDraw = False
+16.1699 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+16.1699 	EXP 	fixation: autoDraw = True
+16.1699 	EXP 	Stimulus: autoDraw = True
+16.3699 	EXP 	Device response: <KeyPress from None: t=16.150173100002576, value=m, duration=0.20526669998071156>
+16.6700 	EXP 	fixation: autoDraw = False
+16.7704 	EXP 	Device response: <KeyPress from None: t=16.760716399992816, value=z, duration=None>
+16.7708 	EXP 	New trial (rep=6, index=0): <Trial 24 (0 in rep 6) data={'color': 'green', 'position': [0.3, 0], 'correct_key': 'm', 'congruency': 'congruent', 'thisN': 24, 'thisTrialN': 0, 'thisRepN': 6}>
+16.7740 	DATA 	Keypress: z
+16.7864 	INFO 	Keyboard events cleared
+16.7863 	EXP 	fixation: autoDraw = False
+16.7863 	EXP 	Stimulus: autoDraw = False
+16.7863 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+16.7863 	EXP 	fixation: autoDraw = True
+16.7863 	EXP 	Stimulus: autoDraw = True
+16.9703 	EXP 	Device response: <KeyPress from None: t=16.760716399992816, value=z, duration=0.19537729999865405>
+17.2862 	EXP 	fixation: autoDraw = False
+17.3696 	EXP 	Device response: <KeyPress from None: t=17.355676299979677, value=m, duration=None>
+17.3699 	EXP 	New trial (rep=6, index=1): <Trial 25 (1 in rep 6) data={'color': 'red', 'position': [0.3, 0], 'correct_key': 'z', 'congruency': 'incongruent', 'thisN': 25, 'thisTrialN': 1, 'thisRepN': 6}>
+17.3725 	DATA 	Keypress: m
+17.3862 	INFO 	Keyboard events cleared
+17.3861 	EXP 	fixation: autoDraw = False
+17.3861 	EXP 	Stimulus: autoDraw = False
+17.3861 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+17.3861 	EXP 	fixation: autoDraw = True
+17.3861 	EXP 	Stimulus: autoDraw = True
+17.5368 	EXP 	Device response: <KeyPress from None: t=17.355676299979677, value=m, duration=0.17366490000858903>
+17.8862 	EXP 	fixation: autoDraw = False
+18.0700 	EXP 	Device response: <KeyPress from None: t=18.062511700001778, value=z, duration=None>
+18.0703 	EXP 	New trial (rep=6, index=2): <Trial 26 (2 in rep 6) data={'color': 'green', 'position': [-0.3, 0], 'correct_key': 'm', 'congruency': 'incongruent', 'thisN': 26, 'thisTrialN': 2, 'thisRepN': 6}>
+18.0736 	DATA 	Keypress: z
+18.0859 	INFO 	Keyboard events cleared
+18.0857 	EXP 	fixation: autoDraw = False
+18.0857 	EXP 	Stimulus: autoDraw = False
+18.0857 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+18.0857 	EXP 	fixation: autoDraw = True
+18.0857 	EXP 	Stimulus: autoDraw = True
+18.2700 	EXP 	Device response: <KeyPress from None: t=18.062511700001778, value=z, duration=0.19989809999242425>
+18.5857 	EXP 	fixation: autoDraw = False
+18.8865 	EXP 	Device response: <KeyPress from None: t=18.876805000007153, value=m, duration=None>
+18.8869 	EXP 	New trial (rep=6, index=3): <Trial 27 (3 in rep 6) data={'color': 'red', 'position': [-0.3, 0], 'correct_key': 'z', 'congruency': 'congruent', 'thisN': 27, 'thisTrialN': 3, 'thisRepN': 6}>
+18.8906 	DATA 	Keypress: m
+18.9024 	INFO 	Keyboard events cleared
+18.9022 	EXP 	fixation: autoDraw = False
+18.9022 	EXP 	Stimulus: autoDraw = False
+18.9022 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+18.9022 	EXP 	fixation: autoDraw = True
+18.9022 	EXP 	Stimulus: autoDraw = True
+19.0696 	EXP 	Device response: <KeyPress from None: t=18.876805000007153, value=m, duration=0.17768829999840818>
+19.4024 	EXP 	fixation: autoDraw = False
+19.4364 	EXP 	Device response: <KeyPress from None: t=19.435215899982722, value=z, duration=None>
+19.4368 	EXP 	New trial (rep=7, index=0): <Trial 28 (0 in rep 7) data={'color': 'red', 'position': [0.3, 0], 'correct_key': 'z', 'congruency': 'incongruent', 'thisN': 28, 'thisTrialN': 0, 'thisRepN': 7}>
+19.4403 	DATA 	Keypress: z
+19.4523 	INFO 	Keyboard events cleared
+19.4521 	EXP 	fixation: autoDraw = False
+19.4521 	EXP 	Stimulus: autoDraw = False
+19.4521 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+19.4521 	EXP 	fixation: autoDraw = True
+19.4521 	EXP 	Stimulus: autoDraw = True
+19.6526 	EXP 	Device response: <KeyPress from None: t=19.435215899982722, value=z, duration=0.21029200000339188>
+19.9523 	EXP 	fixation: autoDraw = False
+20.1527 	EXP 	Device response: <KeyPress from None: t=20.144103300001007, value=z, duration=None>
+20.1531 	EXP 	New trial (rep=7, index=1): <Trial 29 (1 in rep 7) data={'color': 'red', 'position': [-0.3, 0], 'correct_key': 'z', 'congruency': 'congruent', 'thisN': 29, 'thisTrialN': 1, 'thisRepN': 7}>
+20.1565 	DATA 	Keypress: z
+20.1686 	INFO 	Keyboard events cleared
+20.1685 	EXP 	fixation: autoDraw = False
+20.1685 	EXP 	Stimulus: autoDraw = False
+20.1685 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+20.1685 	EXP 	fixation: autoDraw = True
+20.1685 	EXP 	Stimulus: autoDraw = True
+20.3525 	EXP 	Device response: <KeyPress from None: t=20.144103300001007, value=z, duration=0.1924501000030432>
+20.6195 	EXP 	Device response: <KeyPress from None: t=20.6129241999879, value=z, duration=None>
+20.6199 	EXP 	New trial (rep=7, index=2): <Trial 30 (2 in rep 7) data={'color': 'green', 'position': [-0.3, 0], 'correct_key': 'm', 'congruency': 'incongruent', 'thisN': 30, 'thisTrialN': 2, 'thisRepN': 7}>
+20.6239 	DATA 	Keypress: z
+20.6352 	INFO 	Keyboard events cleared
+20.6351 	EXP 	fixation: autoDraw = False
+20.6351 	EXP 	Stimulus: autoDraw = False
+20.6351 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+20.6351 	EXP 	fixation: autoDraw = True
+20.6351 	EXP 	Stimulus: autoDraw = True
+20.7855 	EXP 	Device response: <KeyPress from None: t=20.6129241999879, value=z, duration=0.1617547000059858>
+21.1351 	EXP 	fixation: autoDraw = False
+21.1689 	EXP 	Device response: <KeyPress from None: t=21.1647488999879, value=m, duration=None>
+21.1693 	EXP 	New trial (rep=7, index=3): <Trial 31 (3 in rep 7) data={'color': 'green', 'position': [0.3, 0], 'correct_key': 'm', 'congruency': 'congruent', 'thisN': 31, 'thisTrialN': 3, 'thisRepN': 7}>
+21.1726 	DATA 	Keypress: m
+21.1849 	INFO 	Keyboard events cleared
+21.1848 	EXP 	fixation: autoDraw = False
+21.1848 	EXP 	Stimulus: autoDraw = False
+21.1848 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+21.1848 	EXP 	fixation: autoDraw = True
+21.1848 	EXP 	Stimulus: autoDraw = True
+21.3355 	EXP 	Device response: <KeyPress from None: t=21.1647488999879, value=m, duration=0.16354010000941344>
+21.6851 	EXP 	fixation: autoDraw = False
+21.6856 	EXP 	Device response: <KeyPress from None: t=21.678233499987982, value=m, duration=None>
+21.6859 	EXP 	New trial (rep=8, index=0): <Trial 32 (0 in rep 8) data={'color': 'red', 'position': [0.3, 0], 'correct_key': 'z', 'congruency': 'incongruent', 'thisN': 32, 'thisTrialN': 0, 'thisRepN': 8}>
+21.6894 	DATA 	Keypress: m
+21.7015 	INFO 	Keyboard events cleared
+21.7013 	EXP 	fixation: autoDraw = False
+21.7013 	EXP 	Stimulus: autoDraw = False
+21.7013 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+21.7013 	EXP 	fixation: autoDraw = True
+21.7013 	EXP 	Stimulus: autoDraw = True
+21.8854 	EXP 	Device response: <KeyPress from None: t=21.678233499987982, value=m, duration=0.2004329999908805>
+22.2014 	EXP 	fixation: autoDraw = False
+22.2019 	EXP 	Device response: <KeyPress from None: t=22.195228900003713, value=z, duration=None>
+22.2022 	EXP 	New trial (rep=8, index=1): <Trial 33 (1 in rep 8) data={'color': 'red', 'position': [-0.3, 0], 'correct_key': 'z', 'congruency': 'congruent', 'thisN': 33, 'thisTrialN': 1, 'thisRepN': 8}>
+22.2055 	DATA 	Keypress: z
+22.2176 	INFO 	Keyboard events cleared
+22.2175 	EXP 	fixation: autoDraw = False
+22.2175 	EXP 	Stimulus: autoDraw = False
+22.2175 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+22.2175 	EXP 	fixation: autoDraw = True
+22.2175 	EXP 	Stimulus: autoDraw = True
+22.3686 	EXP 	Device response: <KeyPress from None: t=22.195228900003713, value=z, duration=0.1662639999995008>
+22.7180 	EXP 	fixation: autoDraw = False
+22.7352 	EXP 	Device response: <KeyPress from None: t=22.725752199999988, value=z, duration=None>
+22.7355 	EXP 	New trial (rep=8, index=2): <Trial 34 (2 in rep 8) data={'color': 'green', 'position': [0.3, 0], 'correct_key': 'm', 'congruency': 'congruent', 'thisN': 34, 'thisTrialN': 2, 'thisRepN': 8}>
+22.7393 	DATA 	Keypress: z
+22.7511 	INFO 	Keyboard events cleared
+22.7509 	EXP 	fixation: autoDraw = False
+22.7509 	EXP 	Stimulus: autoDraw = False
+22.7509 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+22.7509 	EXP 	fixation: autoDraw = True
+22.7509 	EXP 	Stimulus: autoDraw = True
+22.9017 	EXP 	Device response: <KeyPress from None: t=22.725752199999988, value=z, duration=0.16618889998062514>
+23.2507 	EXP 	fixation: autoDraw = False
+23.2678 	EXP 	Device response: <KeyPress from None: t=23.260035299987067, value=m, duration=None>
+23.2682 	EXP 	New trial (rep=8, index=3): <Trial 35 (3 in rep 8) data={'color': 'green', 'position': [-0.3, 0], 'correct_key': 'm', 'congruency': 'incongruent', 'thisN': 35, 'thisTrialN': 3, 'thisRepN': 8}>
+23.2722 	DATA 	Keypress: m
+23.2841 	INFO 	Keyboard events cleared
+23.2840 	EXP 	fixation: autoDraw = False
+23.2840 	EXP 	Stimulus: autoDraw = False
+23.2840 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+23.2840 	EXP 	fixation: autoDraw = True
+23.2840 	EXP 	Stimulus: autoDraw = True
+23.4173 	EXP 	Device response: <KeyPress from None: t=23.260035299987067, value=m, duration=0.1497215999988839>
+23.7843 	EXP 	fixation: autoDraw = False
+24.0361 	DATA 	Keypress: m
+24.0512 	EXP 	Device response: <KeyPress from None: t=24.03558929997962, value=m, duration=None>
+24.0516 	EXP 	New trial (rep=9, index=0): <Trial 36 (0 in rep 9) data={'color': 'red', 'position': [-0.3, 0], 'correct_key': 'z', 'congruency': 'congruent', 'thisN': 36, 'thisTrialN': 0, 'thisRepN': 9}>
+24.0676 	INFO 	Keyboard events cleared
+24.0675 	EXP 	fixation: autoDraw = False
+24.0675 	EXP 	Stimulus: autoDraw = False
+24.0675 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+24.0675 	EXP 	fixation: autoDraw = True
+24.0675 	EXP 	Stimulus: autoDraw = True
+24.2179 	EXP 	Device response: <KeyPress from None: t=24.03558929997962, value=m, duration=0.16638280000188388>
+24.5672 	EXP 	fixation: autoDraw = False
+24.7011 	EXP 	Device response: <KeyPress from None: t=24.69441659998847, value=z, duration=None>
+24.7014 	EXP 	New trial (rep=9, index=1): <Trial 37 (1 in rep 9) data={'color': 'green', 'position': [-0.3, 0], 'correct_key': 'm', 'congruency': 'incongruent', 'thisN': 37, 'thisTrialN': 1, 'thisRepN': 9}>
+24.7050 	DATA 	Keypress: z
+24.7168 	INFO 	Keyboard events cleared
+24.7167 	EXP 	fixation: autoDraw = False
+24.7167 	EXP 	Stimulus: autoDraw = False
+24.7167 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+24.7167 	EXP 	fixation: autoDraw = True
+24.7167 	EXP 	Stimulus: autoDraw = True
+24.8510 	EXP 	Device response: <KeyPress from None: t=24.69441659998847, value=z, duration=0.1501431000069715>
+25.2169 	EXP 	fixation: autoDraw = False
+25.4355 	DATA 	Keypress: m
+25.4505 	EXP 	Device response: <KeyPress from None: t=25.43457829998806, value=m, duration=None>
+25.4510 	EXP 	New trial (rep=9, index=2): <Trial 38 (2 in rep 9) data={'color': 'green', 'position': [0.3, 0], 'correct_key': 'm', 'congruency': 'congruent', 'thisN': 38, 'thisTrialN': 2, 'thisRepN': 9}>
+25.4669 	INFO 	Keyboard events cleared
+25.4667 	EXP 	fixation: autoDraw = False
+25.4667 	EXP 	Stimulus: autoDraw = False
+25.4667 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: green, alpha=1.0>
+25.4667 	EXP 	fixation: autoDraw = True
+25.4667 	EXP 	Stimulus: autoDraw = True
+25.6336 	EXP 	Device response: <KeyPress from None: t=25.43457829998806, value=m, duration=0.19539110001642257>
+25.9669 	EXP 	fixation: autoDraw = False
+26.0176 	EXP 	Device response: <KeyPress from None: t=26.00660880000214, value=m, duration=None>
+26.0180 	EXP 	New trial (rep=9, index=3): <Trial 39 (3 in rep 9) data={'color': 'red', 'position': [0.3, 0], 'correct_key': 'z', 'congruency': 'incongruent', 'thisN': 39, 'thisTrialN': 3, 'thisRepN': 9}>
+26.0216 	DATA 	Keypress: m
+26.0334 	INFO 	Keyboard events cleared
+26.0332 	EXP 	fixation: autoDraw = False
+26.0332 	EXP 	Stimulus: autoDraw = False
+26.0332 	EXP 	Stimulus: fillColor = <psychopy.colors.Color: red, alpha=1.0>
+26.0332 	EXP 	fixation: autoDraw = True
+26.0332 	EXP 	Stimulus: autoDraw = True
+26.2005 	EXP 	Device response: <KeyPress from None: t=26.00660880000214, value=m, duration=0.18208119997871108>
+26.5333 	EXP 	fixation: autoDraw = False
+26.6336 	EXP 	Device response: <KeyPress from None: t=26.623901999992086, value=z, duration=None>
+26.6347 	DATA 	Keypress: z
+26.6496 	EXP 	fixation: autoDraw = False
+26.6496 	EXP 	Stimulus: autoDraw = False
+26.6500 	EXP 	SimonTask: status = STOPPED
+26.6670 	INFO 	saved data to "C:\\Users\\Admin\\OneDrive\\Desktop\\LAB IN PSY'\\psychopy\\simon task\\data\\2_SimonTask_2025-11-01_14h52.07.374.csv"
+26.6690 	INFO 	saved data to C:\Users\Admin\OneDrive\Desktop\LAB IN PSY'\psychopy\simon task\data\2_SimonTask_2025-11-01_14h52.07.374.psydat
+27.2954 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+27.2987 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
